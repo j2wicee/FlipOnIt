@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		022D98B72F0514E000CE7270 /* FlipOnIt.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FlipOnIt.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		0299ABAC2F073216002D9139 /* FlipOnIt.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FlipOnIt.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -33,16 +33,8 @@
 			isa = PBXGroup;
 			children = (
 				022D98B92F0514E000CE7270 /* FlipOnIt */,
-				022D98B82F0514E000CE7270 /* Products */,
+				0299ABAC2F073216002D9139 /* FlipOnIt.app */,
 			);
-			sourceTree = "<group>";
-		};
-		022D98B82F0514E000CE7270 /* Products */ = {
-			isa = PBXGroup;
-			children = (
-				022D98B72F0514E000CE7270 /* FlipOnIt.app */,
-			);
-			name = Products;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -67,7 +59,7 @@
 			packageProductDependencies = (
 			);
 			productName = FlipOnIt;
-			productReference = 022D98B72F0514E000CE7270 /* FlipOnIt.app */;
+			productReference = 0299ABAC2F073216002D9139 /* FlipOnIt.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -95,7 +87,7 @@
 			mainGroup = 022D98AE2F0514E000CE7270;
 			minimizedProjectReferenceProxies = 1;
 			preferredProjectObjectVersion = 77;
-			productRefGroup = 022D98B82F0514E000CE7270 /* Products */;
+			productRefGroup = 022D98AE2F0514E000CE7270;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
@@ -251,6 +243,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 42A6JV7HWD;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -282,6 +275,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 42A6JV7HWD;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
